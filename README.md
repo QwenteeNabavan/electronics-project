@@ -1,9 +1,3 @@
-# ⚡ Electronics & Embedded Project
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![KiCad](https://img.shields.io/badge/EDA-KiCad%20v8%2B-blue.svg)](https://kicad.org/)
-[![PlatformIO](https://img.shields.io/badge/Firmware-PlatformIO-orange.svg)](https://platformio.org/)
-
 Комплексний репозиторій для розробки апаратної частини (Hardware / PCB) та вбудованого програмного забезпечення (Firmware / Embedded).
 
 ---
@@ -59,29 +53,6 @@ electronics-project/
 1. Скористайтеся архівом з Gerber-файлами в папці [`hardware/gerber/`](./hardware/gerber/).
 2. Специфікація компонентів для замовлення та монтажу (SMT) доступна у файлі [`hardware/bom/bom_template.csv`](./hardware/bom/bom_template.csv).
 3. PDF-версія схеми для зручного монтажу розміщена в [`docs/schematics/`](./docs/schematics/).
-
----
-
-## 💻 Прошивка (Firmware)
-
-Прошивка організована для роботи з **VS Code + розширення PlatformIO**.
-
-### Збірка та прошивка
-
-1. Відкрийте папку `firmware/` у Visual Studio Code з установленим розширенням **PlatformIO IDE**.
-2. У файлі `platformio.ini` оберіть необхідну платформу (за замовчуванням налаштовано ESP32, також додані готові профілі для STM32 та Arduino).
-3. Збірка проєкту:
-   ```bash
-   pio run
-   ```
-4. Завантаження у мікроконтролер:
-   ```bash
-   pio run --target upload
-   ```
-5. Монітор послідовного порту:
-   ```bash
-   pio device monitor
-   ```
 
 ---
 
